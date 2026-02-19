@@ -1,0 +1,132 @@
+body {
+    width: 960px;
+    max-width: 100%;
+    margin: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1em;
+    line-height: 2em;
+}
+
+nav li {
+    list-style-type: none;
+    margin-left: -40px;
+}
+
+a {
+    color: #B3679B;
+}
+
+a:active {
+    color: #222E50;
+}
+
+img {
+    width: 100%;
+}
+
+h1 {
+    font-size: 1.5em;
+}
+
+
+h2 {
+    width: 100%;
+    color: #B3679B;
+    background-color: #EFEFEF;
+    font-size: 1em;
+    padding-left: 10px;
+    border: 1px solid;
+    border-radius: 5px;
+    border-color: #222E50;
+}
+
+/* home page styles */
+main p {
+    width: 33%; 
+    border: 1px solid #222E50; 
+    border-radius: 25px; 
+    padding: 30px; 
+    text-align: center;
+}
+
+.twothirds, main {
+    width: 80%;
+}
+
+/* feature page styles */
+nav li li {
+    text-indent: 40px;
+}
+
+.featuretitle {
+    font-weight: 800;
+}
+
+td {
+    padding: 20px;
+}
+
+td:first-of-type:not([colspan]) {
+    background-color: #EFEFEF;
+}
+
+.feature-container {
+    width: 95%;
+    height: 60%;
+    background-color: #EFEFEF;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.feature-container p:first-child {
+    font-size: 1.2em;
+}
+
+.feature-container img{
+    width: 300px;
+    border-radius: 20px;
+}
+
+.feature-container li, .feature-container p:nth-child(3) {
+    text-align: left;
+}
+
+.feature-container p:last-child {
+    text-align: right;
+}
+
+/* community page styles */
+.community div {
+    width: 33%;
+    border: 1px solid #222E50;
+    border-radius: 10px;
+    padding: 10px;
+    margin-bottom: 10px;
+    text-align: center;
+}   
+
+.community p span:first-of-type {
+    font-weight: 800;
+    font-style: normal;
+}   
+
+.community p span {
+    font-style: italic;
+}   
+
+.community div img[alt*="care"] {
+    border-bottom: 10px solid #7CA982;
+    padding-bottom: 30px;
+}  
+
+.community div img[alt*="quizzes"] {
+    border-bottom: 10px solid #E6A563;
+    padding-bottom: 30px;
+}  
+
+.community div img[alt*="community"] {
+    border-bottom: 10px solid #B36793;
+    padding-bottom: 30px;
+}  
